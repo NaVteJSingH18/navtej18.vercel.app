@@ -48,7 +48,7 @@ export default function AllBlogs() {
       <div className="mb-8">
         <button
           onClick={() => navigate("/")}
-          className="secondary-action !px-4 !py-2 text-sm"
+          className="secondary-action px-4 py-2 text-sm"
           type="button"
         >
           <ArrowLeft size={16} />

@@ -3,7 +3,8 @@ import nsLogo from "../speed-letter-ns-logo-isolated-on-white-background-vector.
 import landingPageImage from "../landingpage.png";
 import placemateImg from "./assets/projects/placemate.png"
 import empImg from "./assets/projects/emp.png"
-
+import beatflowImg from "./assets/projects/beatflow.png";
+import voyageai from "./assets/projects/voyageai"
 export const navItems = [
   { label: "Home", href: "#home", id: "home" },
   { label: "About", href: "#about", id: "about" },
@@ -28,20 +29,29 @@ export const skillGroups = [
 ];
 
 export const projectsData = [
-  {
+   {
     title: "PlaceMate",
-    description: "Campus placement portal for students, recruiters and application tracking.",
+    description:
+      "Campus placement portal for students, recruiters and application tracking.",
     image: placemateImg,
-    tech: ["React", "Tailwind"],
-    liveUrl: "https://placemate-app.vercel.app/", // Add your live link here if you have one!
-    repoUrl: "https://github.com/NaVteJSingH18/PlaceMate", 
+    tech: ["React", "Tailwind", "Mongodb", "Express", "Nodejs"],
+    liveUrl: "https://placemate-theta.vercel.app/", // Add your live link here if you have one!
+    repoUrl: "https://github.com/NaVteJSingH18/PlaceMate",
+  },
+    {
+    title: "Voyage ai",
+    description: "An ai tripplanner and expese tracker",
+    image: voyageai,
+    tech: ["React", "Tailwind", "Mongodb", "Express", "Nodejs"],
+    liveUrl: "https://voyage-ai-black.vercel.app/",
+    repoUrl: "https://github.com/NaVteJSingH18/Voyage-Ai",
   },
   {
     title: "BeatFlow Landing Page",
     description: "A responsive music landing page focused on sharp visual hierarchy, fast loading, and a clear conversion path.",
-    image: landingPageImage,
+    image: beatflowImg,
     tech: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "https://navtejsingh18.github.io/Landing-page/",
+    liveUrl: "https://napster-beat.vercel.app/",
     repoUrl: "https://github.com/navtejsingh18",
   },
 {
