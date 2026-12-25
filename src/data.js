@@ -4,7 +4,7 @@ import landingPageImage from "../landingpage.png";
 import placemateImg from "./assets/projects/placemate.png"
 import empImg from "./assets/projects/emp.png"
 import beatflowImg from "./assets/projects/beatflow.png";
-import voyageai from "./assets/projects/voyageai"
+import voyageai from "./assets/projects/voyageai.png";
 export const navItems = [
   { label: "Home", href: "#home", id: "home" },
   { label: "About", href: "#about", id: "about" },
